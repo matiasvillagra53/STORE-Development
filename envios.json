@@ -1,0 +1,23 @@
+[
+  {
+    "codigo": "123456",
+    "nombre": "Juan",
+    "apellido": "Pérez",
+    "domicilio": "Av. Siempre Viva 742",
+    "estado": "Ingresado"
+  },
+  {
+    "codigo": "789101",
+    "nombre": "Ana",
+    "apellido": "García",
+    "domicilio": "Calle Falsa 123",
+    "estado": "En camino"
+  },
+  {
+    "codigo": "112233",
+    "nombre": "Carlos",
+    "apellido": "López",
+    "domicilio": "Belgrano 456",
+    "estado": "Entregado"
+  }
+]
